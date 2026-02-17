@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мої роботи | Артем Маркушин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="phishing.html">Фішинг</a>
+        <a href="vishing.html">Вішинг</a>
+        <a href="tools.html">Захист</a>
+        <a href="action.html">Алгоритм</a>
+        <a href="portfolio.html">Мої роботи</a>
+    </nav>
+
+    <div class="container">
+        <header class="hero">
+            <h1>Портфоліо навчального проєкту</h1>
+            <p>Автор: Артем Маркушин, учень групи №12</p>
+        </header>
+
+        <div class="info-card">
+            <span class="badge">ВІЗУАЛІЗАЦІЯ</span>
+            <h3>Інфографіка: Структура кібербезпеки</h3>
+            <div class="feature-row">
+                <div class="text-content">
+                    <p>Ця інфографіка візуалізує ключові етапи проекту: від вивчення теорії та нормативної бази до створення практичних інструментів захисту та відеоінструкцій.</p>
+                    <button onclick="downloadFile('infografika.png', 'Infografika_Kyberbezpeka.png')" class="download-btn">📥 Завантажити інфографіку</button>
+                </div>
+                <div class="image-box">
+                    <img src="infografika.png" alt="Інфографіка проекту">
+                </div>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <span class="badge">ГРАФІКА</span>
+            <h3>Інформаційні буклети (2 сторони)</h3>
+            <p style="margin-bottom: 20px;">Двостороння пам'ятка з правилами фінансової гігієни, контактами Кіберполіції та переліком офіційних банківських ресурсів.</p>
+            <div style="margin-bottom: 15px;">
+                <button onclick="downloadFile('buklet1.png', 'Buklet_Storona_1.png')" class="download-btn">📥 Завантажити сторону 1</button>
+                <button onclick="downloadFile('buklet2.png', 'Buklet_Storona_2.png')" class="download-btn" style="margin-left: 10px;">📥 Завантажити сторону 2</button>
+            </div>
+            <div class="grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="image-box">
+                    <img src="buklet1.png" alt="Буклет сторона 1" style="width: 100%;">
+                </div>
+                <div class="image-box">
+                    <img src="buklet2.png" alt="Буклет сторона 2" style="width: 100%;">
+                </div>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <span class="badge">ТЕОРІЯ</span>
+            <h3>Реферат: «Кібершахрайства»</h3>
+            <div class="feature-row">
+                <div class="text-content">
+                    <p>Текстова частина проекту, де розібрано схеми зламу соцмереж та правила створення надійних паролів (8+ символів, великі літери, спецсимволи).</p>
+                    <button onclick="downloadFile('referat.jpg', 'Referat_Kibershaxrajstva.jpg')" class="download-btn">📥 Завантажити реферат</button>
+                </div>
+                <div class="image-box">
+                    <img src="referat.jpg" alt="Реферат">
+                </div>
+            </div>
+        </div>
+
+        <div class="info-card" style="border-left-color: #ff4d4d;">
+            <span class="badge" style="background: rgba(255, 77, 77, 0.2); color: #ff4d4d;">МЕДІА</span>
+            <h3>Навчальний відеоролик</h3>
+            <div class="feature-row">
+                <div class="text-content">
+                    <p>Відеогайд про те, як розпізнати фішингові посилання та захистити свої соціальні виплати від шахрайських дій.</p>
+                    <button onclick="downloadFile('video.mp4', 'Navchalnij_Videorolyk.mp4')" class="download-btn">📥 Завантажити відео</button>
+                </div>
+                <div class="image-box">
+                    <video width="100%" controls style="border-radius: 15px; border: 1px solid #30363d;">
+                        <source src="video.mp4" type="video/mp4">
+                        Ваш браузер не підтримує відео.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>&copy; 2026 Проєкт "Безпека активів".</footer>
+
+    <script>
+        function downloadFile(fileUrl, fileName) {
+            const link = document.createElement('a');
+            link.href = fileUrl;
+            link.download = fileName;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+    </script>
+</body>
+</html>
